@@ -11,6 +11,6 @@ There were some complications with getting the correct user information to and f
 For our 3rd spring we then got the client to connect with server for 3 different clients (and not just one and the other 2 players being the computer picking). 
 
 ## Sprint 4
-For our 4th sprint we added the option for playing again and lastly we added that if a player picks another tool than rock, paper, scissors (0, 1, 2) it will say it's an invalid answer and the user will have to pick again.
+For our 4th sprint we added the option for playing again and lastly we added that if a player answers anything else than yes/no for "do you want to start a game?" and if the player picks another tool than rock, paper, scissors (0, 1, 2) it will say it's an invalid answer and the user will have to pick again.
 
 Throughout the whole process some small commits with comments and small bug fixes were made.  
