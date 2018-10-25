@@ -6,3 +6,5 @@ The game is a client-server application. The code for the server can be found he
 https://github.com/RasmusKW/officialRPS
 
 This game was developed as a mini project for programming. It uses knowledge from the course including topics like multithreading and networking.
+
+We used TCP where the client sends strings and integers to the server and the server sends back strings to the client. 
